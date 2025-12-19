@@ -1,0 +1,14 @@
+SOC INCIDENT REPORT
+===================
+Generated: 2025-12-19 08:33:05.769350 UTC
+
+User: admin
+Risk Vectors: Endpoint, Identity, Network, Phishing
+Assessment: Confirmed multi-vector security incident.
+Recommended Actions:
+- Disable account
+- Force credential reset
+- Isolate affected endpoint
+- Block related IPs/domains
+- Perform full forensic review
+

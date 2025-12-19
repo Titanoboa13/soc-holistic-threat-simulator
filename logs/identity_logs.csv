@@ -1,0 +1,4 @@
+timestamp,user,source_ip,event_type,result,mfa_used,severity
+2025-12-18 09:10:01,ergin,10.0.0.15,Login,Success,Yes,Low
+2025-12-18 09:18:22,admin,185.199.110.10,Login,Success,No,High
+2025-12-18 09:18:45,admin,185.199.110.10,MFA,Bypassed,No,Critical

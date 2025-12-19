@@ -1,0 +1,3 @@
+timestamp,host,user,process_name,destination_ip,destination_domain,protocol,action,severity
+2025-12-18 09:15:02,WIN-02,admin,powershell.exe,91.203.5.88,unknown-domain.xyz,HTTPS,Allowed,High
+2025-12-18 09:22:10,WIN-03,user1,mshta.exe,45.77.88.12,c2.badserver.net,HTTPS,Allowed,Critical

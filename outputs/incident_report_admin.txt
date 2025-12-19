@@ -1,0 +1,31 @@
+SOC INCIDENT REPORT
+===================
+Generated: 2025-12-19 12:00:44.856323+00:00
+
+User: admin
+Risk Vectors: Endpoint, Identity, Network, Phishing
+Risk Score: 10.0
+Severity: Critical
+
+MITRE ATT&CK Mapping:
+- Endpoint → Execution
+  - T1059: Command and Scripting Interpreter
+  - T1218: Signed Binary Proxy Execution
+- Network → Command and Control
+  - T1071: Application Layer Protocol
+  - T1043: Commonly Used Port
+- Phishing → Initial Access
+  - T1566: Phishing
+- Identity → Credential Access
+  - T1110: Brute Force
+  - T1078: Valid Accounts
+
+Assessment:
+Multi-vector correlated activity indicates a confirmed security incident.
+
+Recommended Actions:
+- Disable or restrict affected account
+- Force credential reset
+- Isolate impacted endpoints
+- Block related IPs/domains
+- Perform forensic review

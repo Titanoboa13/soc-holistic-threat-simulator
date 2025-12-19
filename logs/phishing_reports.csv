@@ -1,0 +1,3 @@
+timestamp,user,email_subject,action_taken,credential_submitted,severity
+2025-12-18 08:55:00,admin,Urgent Password Reset,Clicked Link,No,High
+2025-12-18 08:56:10,admin,Urgent Password Reset,Credentials Entered,Yes,Critical

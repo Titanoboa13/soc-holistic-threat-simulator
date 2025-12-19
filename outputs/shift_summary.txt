@@ -1,0 +1,9 @@
+SOC SHIFT SUMMARY
+=================
+Generated: 2025-12-19 12:00:44.853898+00:00
+
+Total Incidents   : 1
+Total Escalations : 1
+
+[INCIDENT] admin | Critical | Score 10.0
+[ESCALATION] user1 | Medium | Score 5.0

