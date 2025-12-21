@@ -46,7 +46,7 @@ soc-holistic-threat-simulator/
 └── README.md
 
 
-## Data Sources Simulated
+Data Sources Simulated
 Endpoint Logs
 
 Process execution telemetry including:
@@ -170,7 +170,7 @@ Severity       : Medium
 Classification : Escalation
 
 
-## Skills Demonstrated
+Skills Demonstrated
 
 SOC alert correlation across multiple security domains
 
@@ -186,7 +186,7 @@ Incident vs escalation decision-making
 
 Shift-based SOC reporting and documentation
 
-## Why This Project Matters
+Why This Project Matters
 
 This project demonstrates how SOC analysts think, not just how they write code:
 
